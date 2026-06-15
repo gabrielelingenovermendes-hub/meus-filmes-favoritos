@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Descendentes 1 — Disney Channel</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <header class="navbar">
+    <div class="navbar__left">
+      <button class="hamburger" id="hamburgerBtn" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+      <a href="#" class="brand">
+        <svg class="brand__logo" viewBox="0 0 90 20" xmlns="http://www.w3.org/2000/svg">
+          <rect width="90" height="20" rx="4" fill="#FF0000"/>
+          <text x="45" y="15" text-anchor="middle" fill="#fff" font-size="13" font-family="Roboto,sans-serif" font-weight="700">▶ FilmesBox</text>
+        </svg>
+      </a>
+    </div>
+    <div class="navbar__center">
+      <div class="search-bar">
+        <input type="text" placeholder="Pesquisar filmes..." id="searchInput" />
+        <button class="search-btn" aria-label="Pesquisar">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+    <div class="navbar__right">
+      <button class="icon-btn" aria-label="Notificações">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/>
+          <path d="M13.73 21a2 2 0 0 1-3.46 0"/>
+        </svg>
+      </button>
+      <div class="avatar">U</div>
+    </div>
+  </header>
+
+  <!-- ===== SIDEBAR ===== -->
+  <aside class="sidebar" id="sidebar">
+    <nav class="sidebar__nav">
+      <a href="#" class="sidebar__item sidebar__item--active">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z"/></svg>
+        <span>Início</span>
+      </a>
+      <a href="#" class="sidebar__item">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 14.5v-9l6 4.5-6 4.5z"/></svg>
+        <span>Em Alta</span>
+      </a>
+      <a href="#" class="sidebar__item">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M4 6H2v14c0 1.1.9 2 2 2h14v-2H4V6zm16-4H8c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zm-8 12.5v-9l6 4.5-6 4.5z"/></svg>
+        <span>Filmes</span>
+      </a>
+      <a href="#" class="sidebar__item">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/></svg>
+        <span>Infantil</span>
+      </a>
+      <hr class="sidebar__divider"/>
+      <a href="#" class="sidebar__item">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+        <span>Favoritos</span>
+      </a>
+      <a href="#" class="sidebar__item">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zm4.24 16L12 15.45 7.77 18l1.12-4.81-3.73-3.23 4.92-.42L12 5l1.92 4.53 4.92.42-3.73 3.23L16.23 18z"/></svg>
+        <span>Avaliações</span>
+      </a>
+    </nav>
+  </aside>
+
+  <!-- ===== CONTEÚDO PRINCIPAL ===== -->
+  <main class="main-content" id="mainContent">
+
+    <!-- PLAYER SECTION -->
+    <section class="player-section">
+      <div class="player-box">
+        <div class="player-wrapper">
+          <iframe
+            id="moviePlayer"
+            src="https://www.youtube.com/embed/iQLFxkGyrRk?rel=0&modestbranding=1&autoplay=0"
+            title="Descendentes 1 — Trailer Oficial Disney Channel"
+            frameborder="0"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            allowfullscreen
+          ></iframe>
+        </div>
+
+        <!-- INFORMAÇÕES DO FILME -->
+        <div class="movie-info">
+          <h1 class="movie-title">Descendentes 1 <span class="badge">Disney Channel</span></h1>
+          <div class="movie-meta">
+            <span class="meta-item">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+              8.2 / 10
+            </span>
+            <span class="meta-item">📅 2015</span>
+            <span class="meta-item">🎬 Kenny Ortega</span>
+            <span class="meta-item">⏱ 1h 52min</span>
+            <span class="meta-item tag">Família</span>
+            <span class="meta-item tag">Musical</span>
+            <span class="meta-item tag">Fantasia</span>
+          </div>
+
+          <div class="action-bar">
+            <button class="btn btn--primary" id="likeBtn">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 9V5a3 3 0 0 0-3-3l-4 9v11h11.28a2 2 0 0 0 2-1.7l1.38-9a2 2 0 0 0-2-2.3H14z"/><path d="M7 22H4a2 2 0 0 1-2-2v-7a2 2 0 0 1 2-2h3"/></svg>
+              <span id="likeCount">4.8K</span>
+            </button>
+            <button class="btn btn--secondary" id="dislikeBtn">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M10 15v4a3 3 0 0 0 3 3l4-9V2H5.72a2 2 0 0 0-2 1.7l-1.38 9a2 2 0 0 0 2 2.3H10z"/><path d="M17 2h2.67A2.31 2.31 0 0 1 22 4v7a2.31 2.31 0 0 1-2.33 2H17"/></svg>
+              Não gostei
+            </button>
+            <button class="btn btn--secondary" id="shareBtn">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg>
+              Compartilhar
+            </button>
+            <button class="btn btn--secondary" id="saveBtn">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg>
+              Salvar
+            </button>
+          </div>
+
+          <div class="channel-bar">
+            <div class="channel-avatar">D</div>
+            <div class="channel-info">
+              <span class="channel-name">Disney Channel Brasil</span>
+              <span class="channel-subs">12,4M inscritos</span>
+            </div>
+            <button class="btn btn--subscribe" id="subscribeBtn">Inscrever-se</button>
+          </div>
+
+          <div class="description-box" id="descBox">
+            <p id="descText">
+              No reino de Auradon, o bondoso príncipe <strong>Ben</strong> (Mitchell Hope) convida quatro filhos de famosos vilões dos contos de fadas para estudar em sua escola real. São eles: <strong>Mal</strong> (Dove Cameron), filha da Malévola; <strong>Evie</strong> (Sofia Carson), filha da Rainha Má; <strong>Carlos</strong> (Cameron Boyce), filho de Cruella De Vil; e <strong>Jay</strong> (Booboo Stewart), filho de Jafar. Criados na Ilha dos Perdidos, eles chegam ao reino com a missão secreta de roubar o cajado mágico da Fada Madrinha — mas aos poucos descobrem que podem escolher seu próprio destino.
+            </p>
+            <button class="desc-toggle" id="descToggle">Mostrar mais ▼</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- SIDEBAR DE FILMES RELACIONADOS -->
+      <aside class="related-panel">
+        <h2 class="related-title">Mais da série Descendentes</h2>
+        <div class="related-list" id="relatedList"></div>
+      </aside>
+    </section>
+
+    <!-- SEÇÃO DE COMENTÁRIOS -->
+    <section class="comments-section">
+      <h2 class="comments-title"><span id="commentCount">3</span> comentários</h2>
+      <div class="comment-input-area">
+        <div class="avatar avatar--sm">V</div>
+        <div class="comment-input-wrapper">
+          <input type="text" class="comment-input" id="commentInput" placeholder="Adicione um comentário..." />
+          <div class="comment-actions" id="commentActions" style="display:none;">
+            <button class="btn btn--ghost" id="cancelComment">Cancelar</button>
+            <button class="btn btn--primary" id="submitComment">Comentar</button>
+          </div>
+        </div>
+      </div>
+      <div class="comments-list" id="commentsList"></div>
+    </section>
+
+  </main>
+
+  <!-- TOAST NOTIFICATION -->
+  <div class="toast" id="toast"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
